@@ -40,7 +40,7 @@ gem "kamal", require: false
 gem "thruster", require: false
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-gem "image_processing", "~> 2.2"
+gem "image_processing", "~> 2.3"
 
 # High-performance libvips image processing library
 gem "ruby-vips"
@@ -76,7 +76,7 @@ gem "redcarpet", "~> 3.6"
 
 gem "letter_opener_web", "~> 3.0", group: :development
 
-gem "omniauth", "~> 2.1"
+gem "omniauth", "~> 2.4"
 gem "omniauth-rails_csrf_protection", "~> 2.0"
 gem "omniauth-github", "~> 2.0"
 
@@ -84,4 +84,4 @@ gem "omniauth-google-oauth2", "~> 1.2"
 
 gem "minitest-mock", "~> 5.27", group: :test
 
-gem "aws-sdk-s3", "~> 1.237", require: false
+gem "aws-sdk-s3", "~> 1.249", require: false
